@@ -1,3 +1,3 @@
 Welcome to the flaskblog wiki!
 
-[Deploy Flask App on Ubuntu(Virtualenv+Gunicorn+Nginx+Supervisor)](https://github.com/defshine/flaskblog/wiki/Deploy-Flask-App-on-Ubuntu(Virtualenv-Gunicorn-Nginx-Supervisor))
+[Deploy Flask App on Ubuntu Server(Virtualenv+Gunicorn+Nginx+Supervisor)](https://github.com/tutengfei/flaskblog/wiki/Deploy-Flask-App-on-Ubuntu--Server-(Virtualenv-Gunicorn-Nginx-Supervisor)))
